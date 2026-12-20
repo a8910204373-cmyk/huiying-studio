@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>洄映 HUIYING STUDIO｜短影音製作與剪輯</title>
+<meta name="description" content="洄映 HUIYING STUDIO：企劃、腳本、拍攝、剪輯，讓你的專業被更多人看見。">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--paper:#F3EEE8;--card:#FBF8F4;--ink:#2B3A47;--deep:#0D1822;--deep2:#15232F;--muted:#5E6B76;--gold:#C79A4B;--gold2:#E6C07E;--cream:#F3EEE8;--line:#DDD5CA;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.85 "Noto Sans TC",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Noto Serif TC",serif;margin:0}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease;transition-delay:var(--d,0s)}.js .rv.in{opacity:1;transform:none}
+header{position:fixed;top:0;left:0;right:0;z-index:20;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:72px}
+.brand{position:relative;width:98px;height:44px;display:block}.brand img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .3s}.brand .d{opacity:0}
+header.s{background:rgba(243,238,232,.95);backdrop-filter:blur(8px);border-color:var(--line)}header.s .brand .d{opacity:1}header.s .brand .l{opacity:0}
+nav{display:flex;gap:28px;align-items:center;font-size:15px;color:var(--cream);transition:color .3s}header.s nav{color:var(--ink)}
+.btn{display:inline-block;background:var(--gold);color:#1a2630;padding:13px 28px;border-radius:999px;font-weight:500;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px);background:var(--gold2)}
+.btn.o{background:none;border:1.5px solid currentColor;color:inherit}.btn.o:hover{background:rgba(255,255,255,.1)}
+nav .btn{padding:9px 22px}
+/* hero */
+.hero{position:relative;height:max(660px,100svh);overflow:hidden;background:linear-gradient(180deg,#0A141D 0%,#152836 42%,#3B4A4F 58%,#C28E55 64%);color:var(--cream)}
+.hero::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");opacity:.07;mix-blend-mode:overlay;z-index:4;pointer-events:none}
+.stars i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.5;animation:tw 4s ease-in-out infinite}
+.sun{position:absolute;left:70%;top:calc(64% - 175px);width:350px;height:350px;border-radius:50%;transform:translateX(-50%);background:radial-gradient(circle at 42% 38%,#F4D79A,#D9A75B 55%,#B8793A);box-shadow:0 0 140px 50px rgba(224,160,80,.35);animation:rise 2.4s ease-out both}
+.glow{position:absolute;left:70%;top:calc(64% - 330px);width:900px;height:660px;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 50%,rgba(230,170,90,.28),transparent 65%)}
+.water{position:absolute;left:0;right:0;top:64%;bottom:0;background:linear-gradient(180deg,#27323A 0%,#14212B 35%,#0A141C 100%);overflow:hidden;z-index:2}
+.refl{position:absolute;left:70%;top:0;width:350px;transform:translateX(-50%)}
+.refl i{position:absolute;left:50%;height:4px;border-radius:3px;background:linear-gradient(90deg,transparent,var(--gold2) 20%,#F6DDA6 50%,var(--gold2) 80%,transparent);animation:sway var(--t) ease-in-out var(--dl) infinite alternate}
+.lines{position:absolute;inset:0;background:repeating-linear-gradient(180deg,rgba(255,255,255,.07) 0 1px,transparent 1px 16px);-webkit-mask:linear-gradient(180deg,#000,transparent 85%);mask:linear-gradient(180deg,#000,transparent 85%)}
+.horizon{position:absolute;left:0;right:0;top:64%;height:1px;background:linear-gradient(90deg,transparent,rgba(240,200,130,.8),transparent);z-index:3}
+.hero .wrap{position:relative;z-index:5;height:100%}
+.hcopy{position:absolute;left:24px;top:calc(50% - 230px);max-width:640px}
+.eyebrow{letter-spacing:.35em;font-size:13.5px;color:var(--gold2);margin-bottom:22px;font-weight:500}
+h1{font-size:clamp(36px,6vw,70px);line-height:1.28;font-weight:900;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+h1 em{font-style:normal;color:var(--gold2)}
+.hero p{max-width:27em;color:#D2D8DC;margin:22px 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{position:absolute;left:24px;right:24px;bottom:44px;display:flex;gap:48px;flex-wrap:wrap}
+.stats b{display:block;font-family:"Noto Serif TC",serif;font-size:26px;color:var(--gold2)}.stats span{font-size:14px;color:#AEB9C1}
+.scroll{position:absolute;right:24px;bottom:44px;font-size:12px;letter-spacing:.3em;color:#AEB9C1;writing-mode:vertical-rl}
+@keyframes tw{50%{opacity:.1}}@keyframes sway{from{transform:translateX(calc(-50% - var(--x)));opacity:var(--o)}to{transform:translateX(calc(-50% + var(--x)));opacity:calc(var(--o)*.55)}}
+@keyframes rise{from{transform:translate(-50%,90px);opacity:0}to{transform:translate(-50%,0);opacity:1}}
+/* marquee */
+.mq{background:var(--deep);color:var(--gold2);overflow:hidden;white-space:nowrap;padding:16px 0;font-family:"Noto Serif TC",serif;font-size:20px;letter-spacing:.2em;border-top:1px solid rgba(255,255,255,.08)}
+.mq div{display:inline-block;animation:mq 28s linear infinite}.mq span{margin:0 26px}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:100px 0}
+.tag{letter-spacing:.35em;font-size:13px;color:var(--gold);font-weight:500;margin-bottom:12px}
+h2{font-size:clamp(30px,4.4vw,46px);font-weight:900;margin-bottom:12px}
+.lead{color:var(--muted);margin:0 0 52px;max-width:36em}
+.dark{background:var(--deep2);color:var(--cream)}.dark .lead{color:#9FB0BC}.dark .tag{color:var(--gold2)}
+/* team */
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:56px 40px}
+.person{position:relative}
+.ph{position:relative;margin:0 0 0 18px}.ph::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1.5px solid var(--gold);z-index:0}
+.ph img{position:relative;z-index:1;width:100%;aspect-ratio:4/4.6;object-fit:cover;display:block;filter:saturate(.95)}
+.no{position:absolute;z-index:2;left:-6px;top:-34px;font-family:"Noto Serif TC",serif;font-weight:900;font-size:84px;line-height:1;color:var(--gold);opacity:.9}
+.person h3{font-size:34px;margin:32px 0 2px}.role{color:var(--gold);font-size:13px;letter-spacing:.25em;margin-bottom:14px}
+.person p{margin:0;color:var(--muted)}.person ul{margin:18px 0 0;padding:0;list-style:none}.person li{padding:9px 0;border-top:1px solid var(--line);font-size:15.5px}.person li b{color:var(--gold);font-weight:500;margin-right:12px}
+/* process */
+.alt{background:#EAE3DA}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border-top:1.5px solid var(--ink)}
+.step{padding:30px 26px 10px 0}.step b{font-family:"Noto Serif TC",serif;font-size:54px;font-weight:900;color:var(--gold);line-height:1}.step h3{font-size:21px;margin:12px 0 6px}.step p{margin:0;color:var(--muted);font-size:15.5px}
+/* cases */
+.sub{font-family:"Noto Serif TC",serif;font-size:22px;margin:0 0 24px;font-weight:600;display:flex;align-items:center;gap:16px}.sub::after{content:"";flex:1;height:1px;background:rgba(255,255,255,.18)}
+.cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px;margin-bottom:64px}
+.case{background:#1C2E3C;border:1px solid rgba(255,255,255,.08);border-radius:8px;overflow:hidden;transition:transform .3s,border-color .3s}.case:hover{transform:translateY(-6px);border-color:var(--gold)}
+video{width:100%;aspect-ratio:9/16;background:#070D13;object-fit:contain;display:block}
+.case .t{padding:18px 20px 24px}.case h3{font-size:19px;margin-bottom:6px}
+.case dt{color:var(--gold2);font-size:13px;font-weight:500;margin-top:10px;letter-spacing:.08em}.case dd{margin:2px 0 0;font-size:14.8px;line-height:1.75;color:#A9B7C1}
+/* price */
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px;align-items:stretch}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:38px 28px;text-align:center;position:relative}
+.plan.hot{background:var(--deep2);color:var(--cream);border-color:var(--gold);transform:scale(1.04);box-shadow:0 24px 60px rgba(13,24,34,.3)}
+.plan.hot::before{content:"最多人選擇";position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:#1a2630;font-size:12.5px;padding:2px 16px;border-radius:99px;font-weight:500}
+.plan h3{font-size:25px}.plan small{display:block;color:var(--muted);font-size:14px;margin-top:14px}.plan.hot small{color:#9FB0BC}
+.plan .p{font-family:"Noto Serif TC",serif;font-size:28px;font-weight:900;margin:2px 0}
+.plan .d{background:rgba(120,130,140,.12);border-radius:6px;padding:8px;margin:14px 0 20px;font-size:15px}
+.plan ul{list-style:none;margin:0 0 28px;padding:0;text-align:left;font-size:15.5px}.plan li{padding:5px 0 5px 26px;position:relative}.plan li::before{content:"✓";position:absolute;left:2px;color:var(--gold);font-weight:500}
+.plan .btn.o{color:var(--ink)}.plan.hot .btn.o{color:var(--cream)}
+.note{margin-top:34px;color:var(--muted);font-size:15px;text-align:center}
+/* contact */
+.contact{position:relative;text-align:center;overflow:hidden;background:linear-gradient(180deg,#0D1822,#16293A)}
+.contact::before{content:"";position:absolute;left:50%;top:-260px;width:520px;height:520px;border-radius:50%;transform:translateX(-50%);background:radial-gradient(circle,rgba(230,170,90,.35),transparent 65%)}
+.contact .wrap{position:relative}
+.qr{background:var(--cream);display:inline-block;padding:14px;border-radius:12px;margin:34px 0 10px}.qr img{width:170px;height:170px;display:block}
+.contact small{display:block;color:#9FB0BC}
+footer{text-align:center;color:#8394A1;font-size:14px;padding:26px 24px 40px;background:var(--deep)}
+@media(max-width:760px){nav a.t{display:none}.hcopy{top:calc(50% - 250px)}.sun{left:50%;width:240px;height:240px;top:calc(64% - 120px)}.glow{left:50%}.refl{left:50%;width:240px}.stats{gap:26px;bottom:28px}.stats b{font-size:21px}.scroll{display:none}section{padding:68px 0}.plan.hot{transform:none}.hcopy p{display:none}.no{font-size:64px;top:-26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap"><a class="brand" href="#top" aria-label="洄映 HUIYING STUDIO"><img class="l" src="img/logo-light.png" alt="洄映 HUIYING STUDIO"><img class="d" src="img/logo.png" alt=""></a>
+<nav><a class="t" href="#team">主理人</a><a class="t" href="#cases">合作案例</a><a class="t" href="#price">報價</a><a class="btn" href="#contact">免費諮詢</a></nav></div></header>
+<main id="top">
+<div class="hero">
+ <div class="stars" id="stars"></div><div class="glow"></div><div class="sun"></div><div class="horizon"></div>
+ <div class="water"><div class="lines"></div><div class="refl" id="refl"></div></div>
+ <div class="wrap">
+  <div class="hcopy">
+   <div class="eyebrow rv">HUIYING STUDIO・短影音製作</div>
+   <h1 class="rv" style="--d:.15s">你負責做好專業，<br>我們負責<em>讓大家看見</em></h1>
+   <p class="rv" style="--d:.3s">從企劃、腳本、拍攝到剪輯，把你的專業變成觀眾看得懂、願意記住的短影音。</p>
+   <div class="cta rv" style="--d:.45s"><a class="btn" href="#contact">免費諮詢</a><a class="btn o" href="#cases">看合作案例</a></div>
+  </div>
+  <div class="stats rv" style="--d:.6s"><div><b>5 年以上</b><span>短影音實戰經驗</span></div><div><b>破十萬</b><span>多支作品觀看數</span></div><div><b>破百萬</b><span>數支爆款短影片</span></div></div>
+  <div class="scroll">SCROLL</div>
+ </div>
+</div>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="team"><div class="wrap">
+ <div class="tag rv">TEAM</div><h2 class="rv">主理人</h2><p class="lead rv">兩位都有五年以上的幕前幕後經驗，懂鏡頭，更懂觀眾。</p>
+ <div class="team">
+  <article class="person rv"><div class="ph"><span class="no">01</span><img src="img/neston.jpg" alt="Neston" loading="lazy"></div><h3>Neston</h3><div class="role">PLANNING・EDITING</div>
+   <p>擁有五年的短影音幕前及幕後拍攝經驗，能迅速抓到現今短影音的流量與趨勢。</p>
+   <ul><li><b>主要</b>企劃、剪輯、腳本、藏鏡人拍攝</li><li><b>成果</b>剪出數支破百萬短影片</li></ul></article>
+  <article class="person rv" style="--d:.15s"><div class="ph"><span class="no">02</span><img src="img/ronni.jpg" alt="Ronni" loading="lazy"></div><h3>Ronni</h3><div class="role">SHOOTING・POST</div>
+   <p>擁有五年以上短影音拍攝及後製剪輯經驗，熟悉社群流量趨勢，擅長掌握影片節奏與吸睛畫面。</p>
+   <ul><li><b>主要</b>腳本撰寫、影片拍攝、剪輯、後製</li><li><b>成果</b>個人帳號與美食帳號累積 2.2 萬、1.5 萬粉絲</li><li><b>備註</b>幕前出鏡可另行洽談報價</li></ul></article>
+ </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+ <div class="tag rv">PROCESS</div><h2 class="rv">合作流程</h2><p class="lead rv">四個步驟，從想法到上線。</p>
+ <div class="steps">
+  <div class="step rv"><b>01</b><h3>需求溝通</h3><p>聊聊你的產業、目標與預算，選定適合的方案。</p></div>
+  <div class="step rv" style="--d:.1s"><b>02</b><h3>腳本企劃</h3><p>規劃題材與腳本，拍攝前先跟你確認方向。</p></div>
+  <div class="step rv" style="--d:.2s"><b>03</b><h3>拍攝剪輯</h3><p>拍攝、剪接、字幕、特效、音效一次完成。</p></div>
+  <div class="step rv" style="--d:.3s"><b>04</b><h3>交付微調</h3><p>確認成品，可免費微調兩次，通過後交付尾款。</p></div>
+ </div>
+</div></section>
+
+<section id="cases" class="dark"><div class="wrap">
+ <div class="tag rv">WORKS</div><h2 class="rv">合作案例</h2><p class="lead rv">不同產業與人設，用對話、第一視角與劇情，把內容說到對的人心裡。</p>
+ <h3 class="sub rv">帳號經營</h3>
+ <div class="cases">
+  <article class="case rv"><video controls playsinline preload="none" poster="v/pineapple.jpg" src="v/pineapple.mp4"></video><div class="t"><h3>鳳梨叔叔</h3><dl><dt>帳號定位</dt><dd>各族群都喜歡看、能舒壓的影片。</dd><dt>拍攝核心</dt><dd>本身已有知名度，透過腳本讓人設更鮮明、吸引更多客群；並以和媽媽互動的劇情，帶出他在嘉義的飲料店，引發購買慾望。</dd></dl></div></article>
+  <article class="case rv" style="--d:.1s"><video controls playsinline preload="none" poster="v/ola.jpg" src="v/ola.mp4"></video><div class="t"><h3>Ola</h3><dl><dt>帳號定位</dt><dd>愛美女性。</dd><dt>拍攝核心</dt><dd>以女性視角分享大家好奇的「叔叔的另一面」與女性相關知識，偶爾帶入商品，增加曝光與買氣。</dd></dl></div></article>
+  <article class="case rv" style="--d:.2s"><video controls playsinline preload="none" poster="v/ronni.jpg" src="v/ronni.mp4"></video><div class="t"><h3>hey.ronni_</h3><dl><dt>帳號定位</dt><dd>一般民眾。</dd><dt>拍攝核心</dt><dd>以一般人的角色帶大家體驗餐廳與行程、避免踩雷；活潑鮮明的介紹增加人設，也能接到業配、提升拍攝品質。</dd></dl></div></article>
+  <article class="case rv"><video controls playsinline preload="none" poster="v/jiangnan.jpg" src="v/jiangnan.mp4"></video><div class="t"><h3>台中江南｜買房不難</h3><dl><dt>帳號定位</dt><dd>買賣房族。</dd><dt>拍攝核心</dt><dd>以對話分享買賣房會遇到的事，用民眾視角詢問房屋政策，增加個人人設、提升案件數並曝光代售房屋，同時拓展人脈。</dd></dl></div></article>
+  <article class="case rv" style="--d:.1s"><video controls playsinline preload="none" poster="v/casey.jpg" src="v/casey.mp4"></video><div class="t"><h3>Caseyhouse</h3><dl><dt>帳號定位</dt><dd>租房及買房族。</dd><dt>拍攝核心</dt><dd>以第一視角第一時間更新房屋資訊與政策，讓想包租代管的屋主第一時間聯絡。</dd></dl></div></article>
+  <article class="case rv" style="--d:.2s"><video controls playsinline preload="none" poster="v/care.jpg" src="v/care.mp4"></video><div class="t"><h3>長照機構</h3><dl><dt>帳號定位</dt><dd>純休閒觀眾，以及家中有長者的家庭。</dd><dt>拍攝核心</dt><dd>用對話提問網路上較隱私的長照問題，增加趣味也讓大家認識長照產業；家中有高齡長輩的觀眾，就會選擇這家活潑的機構。</dd></dl></div></article>
+  <article class="case rv"><video controls playsinline preload="none" poster="v/aircon.jpg" src="v/aircon.mp4"></video><div class="t"><h3>室內空調</h3><dl><dt>帳號定位</dt><dd>家中冷氣需要安裝與維修的民眾，以及同業師傅。</dd><dt>拍攝核心</dt><dd>透過真實案例與對話敘事，讓大家了解產業祕辛，增加公司曝光、帶來案件。</dd></dl></div></article>
+ </div>
+ <h3 class="sub rv">純接案</h3>
+ <div class="cases" style="margin-bottom:0">
+  <article class="case rv"><video controls playsinline preload="none" poster="v/campus.jpg" src="v/campus.mp4"></video><div class="t"><h3>校園活動廣告</h3><dl><dt>服務內容</dt><dd>拍攝後置、錄音、特效剪輯、字幕、音效。</dd></dl></div></article>
+  <article class="case rv" style="--d:.1s"><video controls playsinline preload="none" poster="v/house.jpg" src="v/house.mp4"></video><div class="t"><h3>台中房屋出售</h3><dl><dt>服務內容</dt><dd>文案、錄音、特效 AI 剪輯、字幕、音效。</dd></dl></div></article>
+ </div>
+</div></section>
+
+<section id="price"><div class="wrap">
+ <div class="tag rv">PRICING</div><h2 class="rv">報價方案</h2><p class="lead rv">依影片的長度與製作規格計價，歡迎先聊聊需求。</p>
+ <div class="price">
+  <div class="plan rv"><h3>基礎</h3><small>費用範圍</small><div class="p">$2,000 ~ $5,000</div><small>每支</small><div class="d">交付時間 <b>2-3 天</b></div>
+   <ul><li>15-30 秒短影音</li><li>基本剪輯 + 字幕</li><li>配樂</li><li>直式 9:16 格式</li></ul><a class="btn o" href="#contact">免費發案詢價</a></div>
+  <div class="plan hot rv" style="--d:.1s"><h3>標準</h3><small>費用範圍</small><div class="p">$5,000 ~ $12,000</div><small>每支</small><div class="d">交付時間 <b>3-5 天</b></div>
+   <ul><li>30-60 秒短影音</li><li>腳本企劃</li><li>專業剪輯 + 特效</li><li>字卡動畫</li><li>含拍攝</li></ul><a class="btn" href="#contact">免費發案詢價</a></div>
+  <div class="plan rv" style="--d:.2s"><h3>精緻</h3><small>費用範圍</small><div class="p">$12,000 ~ $30,000</div><small>每支</small><div class="d">交付時間 <b>5-10 天</b></div>
+   <ul><li>系列短影音（3-5 支）</li><li>完整企劃 + 腳本</li><li>專業拍攝團隊</li><li>後製動畫</li><li>多平台格式輸出</li></ul><a class="btn o" href="#contact">免費發案詢價</a></div>
+ </div>
+ <p class="note rv">合作方式：先支付 50% 訂金，影片完成確認無誤後交付尾款；無重大錯誤可免費微調兩次。</p>
+</div></section>
+
+<section id="contact" class="contact dark"><div class="wrap">
+ <div class="tag rv">CONTACT</div><h2 class="rv">先聊聊，免費評估內容方向</h2><p class="lead rv" style="margin:0 auto 28px">想讓更多人看見你的專業？傳訊息給我們。</p>
+ <a class="btn rv" href="https://line.me/ti/p/ru3hPQn3JU">LINE 免費諮詢</a><br>
+ <div class="qr rv"><img src="img/qr.png" alt="洄映 LINE QR code" loading="lazy"></div><small>或用手機掃描 QR code 加入 LINE</small>
+</div></section>
+</main>
+<footer>© 2026 洄映 HUIYING STUDIO　短影音企劃・拍攝・剪輯</footer>
+<script>
+(function(){
+var r=document.getElementById('refl'),h='';
+for(var i=0;i<20;i++){var w=Math.round(340*(1-i/26)*(.75+Math.random()*.25));
+h+='<i style="top:'+(6+i*14)+'px;width:'+w+'px;--x:'+(4+i*1.6)+'px;--o:'+(.95-i*.04).toFixed(2)+';--t:'+(2.4+Math.random()*2.4).toFixed(1)+'s;--dl:-'+(Math.random()*3).toFixed(1)+'s"></i>'}
+r.innerHTML=h;
+var s='';for(var j=0;j<40;j++)s+='<i style="left:'+(Math.random()*100)+'%;top:'+(Math.random()*52)+'%;animation-delay:-'+(Math.random()*4).toFixed(1)+'s"></i>';
+document.getElementById('stars').innerHTML=s;
+var w=['企劃','腳本','拍攝','剪輯','後製','字幕','特效','音效'],m='';for(var k=0;k<2;k++)w.forEach(function(x){m+='<span>'+x+'</span><span>✦</span>'});
+document.getElementById('mq').innerHTML=m+m;
+var hd=document.getElementById('hd');function sc(){hd.classList.toggle('s',scrollY>60)}sc();addEventListener('scroll',sc,{passive:true});
+var els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(x){io.observe(x)})}else els.forEach(function(x){x.classList.add('in')});
+document.querySelectorAll('video').forEach(function(v){v.addEventListener('play',function(){document.querySelectorAll('video').forEach(function(o){if(o!==v)o.pause()})})});
+})();
+</script>
+</body>
+</html>
